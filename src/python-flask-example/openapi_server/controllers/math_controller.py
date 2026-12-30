@@ -14,7 +14,7 @@ def mysqrt(body):  # noqa: E501
 
     return dict(
         x=body['x'],
-        result=math.sqrt()
+        result=math.sqrt(body['x'])
     )
 
 
